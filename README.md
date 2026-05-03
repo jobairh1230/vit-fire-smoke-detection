@@ -28,6 +28,14 @@ The dataset's official benchmark (ResNet-50, published by DeepQuestAI) achieves 
 
 ![Training Curves](assets/training_curves.png)
 
+## inference_demo_resnet
+
+![Training Curves](assets/inference_demo_resnet.png)
+
+## inference_demo_vit
+
+![Training Curves](assets/inference_demo_vit.png)
+
 ## 🗂️ Dataset
 
 **[DeepQuestAI Fire-Smoke-Dataset](https://github.com/DeepQuestAI/Fire-Smoke-Dataset)** — 3000 images, 3 classes (1000 per class).
